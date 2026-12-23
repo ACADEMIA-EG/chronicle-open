@@ -1,0 +1,19 @@
+name: A number or fact looks wrong
+description: Something on screen does not match a source you trust
+title: "Wrong: "
+labels: [data]
+body:
+  - type: textarea
+    id: seen
+    attributes:
+      label: "What did Chronicle show?"
+      description: "The object or event, the number, and the date and time (UTC) if it was live."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What should it be?"
+      description: "Add a link to a source."
+    validations:
+      required: true

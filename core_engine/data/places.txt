@@ -1,0 +1,252 @@
+# Built-in gazetteer for "show me Qatar today" (no external geocoder: Render's shared IP gets throttled).
+# country|aliases (;)|capital|capital lat|capital lon|radius km for "what is happening there"[|centre lat|centre lon when the country is large]
+# city|aliases|name|lat|lon|radius km   (rows starting with "city|" are non-capital cities)
+# Coordinates are approximate (about 0.1 degree): they are used for weather lookups and distance filters, not navigation.
+country|afghanistan||Kabul|34.53|69.17|500
+country|albania||Tirana|41.33|19.82|200
+country|algeria||Algiers|36.75|3.06|1200|28.0|2.6
+country|andorra||Andorra la Vella|42.51|1.52|80
+country|angola||Luanda|-8.84|13.23|800|-12.3|17.5
+country|antigua and barbuda|antigua|Saint John's|17.12|-61.85|100
+country|argentina||Buenos Aires|-34.60|-58.38|1500|-35.0|-65.0
+country|armenia||Yerevan|40.18|44.51|200
+country|australia||Canberra|-35.28|149.13|2500|-25.0|134.0
+country|austria||Vienna|48.21|16.37|300
+country|azerbaijan||Baku|40.41|49.87|300
+country|bahamas|the bahamas|Nassau|25.05|-77.35|300
+country|bahrain||Manama|26.23|50.59|100
+country|bangladesh||Dhaka|23.81|90.41|300
+country|barbados||Bridgetown|13.10|-59.61|80
+country|belarus||Minsk|53.90|27.57|400
+country|belgium||Brussels|50.85|4.35|200
+country|belize||Belmopan|17.25|-88.77|200
+country|benin||Porto-Novo|6.50|2.63|400
+country|bhutan||Thimphu|27.47|89.64|200
+country|bolivia||La Paz|-16.49|-68.12|800|-16.7|-64.7
+country|bosnia and herzegovina|bosnia|Sarajevo|43.86|18.41|200
+country|botswana||Gaborone|-24.65|25.91|600|-22.3|24.7
+country|brazil|brasil|Brasilia|-15.79|-47.88|2500|-10.8|-52.9
+country|brunei||Bandar Seri Begawan|4.94|114.95|100
+country|bulgaria||Sofia|42.70|23.32|300
+country|burkina faso||Ouagadougou|12.37|-1.52|500
+country|burundi||Gitega|-3.43|29.92|150
+country|cabo verde|cape verde|Praia|14.93|-23.51|200
+country|cambodia||Phnom Penh|11.56|104.92|350
+country|cameroon||Yaounde|3.85|11.50|600|5.7|12.7
+country|canada||Ottawa|45.42|-75.70|3000|56.0|-96.0
+country|central african republic|car|Bangui|4.36|18.56|700
+country|chad||N'Djamena|12.13|15.05|1000|15.4|18.7
+country|chile||Santiago|-33.45|-70.67|2200|-35.7|-71.5
+country|china|prc|Beijing|39.90|116.40|2500|35.0|103.0
+country|colombia||Bogota|4.71|-74.07|800|4.6|-74.3
+country|comoros||Moroni|-11.70|43.26|100
+country|dr congo|democratic republic of the congo;drc;congo-kinshasa;congo;dr of the congo|Kinshasa|-4.44|15.27|1300|-2.9|23.7
+country|republic of the congo|congo-brazzaville;congo brazzaville|Brazzaville|-4.27|15.28|600
+country|costa rica||San Jose|9.93|-84.08|250
+country|cote d'ivoire|ivory coast;côte d'ivoire|Yamoussoukro|6.82|-5.28|500
+country|croatia||Zagreb|45.81|15.98|300
+country|cuba||Havana|23.11|-82.37|600|21.7|-79.0
+country|cyprus||Nicosia|35.19|33.38|150
+country|czechia|czech republic|Prague|50.08|14.44|250
+country|denmark||Copenhagen|55.68|12.57|300
+country|djibouti||Djibouti|11.59|43.15|150
+country|dominica||Roseau|15.30|-61.39|80
+country|dominican republic||Santo Domingo|18.49|-69.93|300
+country|ecuador||Quito|-0.18|-78.47|400
+country|egypt||Cairo|30.04|31.24|700|26.8|30.8
+country|el salvador||San Salvador|13.69|-89.19|200
+country|equatorial guinea||Malabo|3.75|8.78|250
+country|eritrea||Asmara|15.32|38.93|400
+country|estonia||Tallinn|59.44|24.75|250
+country|eswatini|swaziland|Mbabane|-26.31|31.13|150
+country|ethiopia||Addis Ababa|9.03|38.74|800|8.6|39.6
+country|fiji||Suva|-18.14|178.44|400
+country|finland||Helsinki|60.17|24.94|600|64.0|26.0
+country|france||Paris|48.86|2.35|600|46.6|2.4
+country|gabon||Libreville|0.42|9.47|400
+country|gambia|the gambia|Banjul|13.45|-16.58|100
+country|georgia||Tbilisi|41.72|44.79|250
+country|germany||Berlin|52.52|13.40|500|51.2|10.4
+country|ghana||Accra|5.60|-0.19|400
+country|greece||Athens|37.98|23.73|500|39.0|22.0
+country|greenland||Nuuk|64.18|-51.72|1500|72.0|-40.0
+country|grenada||Saint George's|12.05|-61.75|80
+country|guatemala||Guatemala City|14.63|-90.51|250
+country|guinea||Conakry|9.64|-13.58|400
+country|guinea-bissau|guinea bissau|Bissau|11.86|-15.60|200
+country|guyana||Georgetown|6.80|-58.16|500
+country|haiti||Port-au-Prince|18.54|-72.34|250
+country|honduras||Tegucigalpa|14.07|-87.19|300
+country|hungary||Budapest|47.50|19.04|300
+country|iceland||Reykjavik|64.15|-21.94|500|64.9|-18.6
+country|india|bharat|New Delhi|28.61|77.21|2000|22.5|79.0
+country|indonesia||Jakarta|-6.21|106.85|2500|-2.5|118.0
+country|iran||Tehran|35.69|51.39|1200|32.4|53.7
+country|iraq||Baghdad|33.31|44.37|600|33.0|43.7
+country|ireland||Dublin|53.35|-6.26|300
+country|israel||Jerusalem|31.77|35.22|200
+country|italy||Rome|41.90|12.50|700|42.8|12.8
+country|jamaica||Kingston|17.99|-76.79|200
+country|japan|nippon|Tokyo|35.68|139.69|1800|36.5|138.0
+country|jordan||Amman|31.95|35.93|300
+country|kazakhstan||Astana|51.17|71.43|1500|48.0|67.0
+country|kenya||Nairobi|-1.29|36.82|600|0.5|37.9
+country|kiribati||Tarawa|1.45|173.03|500
+country|kosovo||Pristina|42.66|21.17|120
+country|kuwait||Kuwait City|29.38|47.99|150
+country|kyrgyzstan||Bishkek|42.87|74.59|400
+country|laos||Vientiane|17.97|102.63|500
+country|latvia||Riga|56.95|24.11|250
+country|lebanon||Beirut|33.89|35.50|120
+country|lesotho||Maseru|-29.31|27.48|150
+country|liberia||Monrovia|6.30|-10.80|300
+country|libya||Tripoli|32.89|13.19|1200|27.0|17.0
+country|liechtenstein||Vaduz|47.14|9.52|50
+country|lithuania||Vilnius|54.69|25.28|250
+country|luxembourg||Luxembourg|49.61|6.13|80
+country|madagascar||Antananarivo|-18.88|47.51|800|-19.4|46.7
+country|malawi||Lilongwe|-13.96|33.77|400
+country|malaysia||Kuala Lumpur|3.14|101.69|900|4.2|108.0
+country|maldives||Male|4.18|73.51|300
+country|mali||Bamako|12.64|-8.00|1000|17.5|-3.5
+country|malta||Valletta|35.90|14.51|80
+country|marshall islands||Majuro|7.09|171.38|400
+country|mauritania||Nouakchott|18.08|-15.98|1000|20.3|-10.3
+country|mauritius||Port Louis|-20.16|57.50|150
+country|mexico||Mexico City|19.43|-99.13|1500|23.6|-102.5
+country|micronesia||Palikir|6.92|158.16|600
+country|moldova||Chisinau|47.01|28.86|200
+country|monaco||Monaco|43.74|7.42|40
+country|mongolia||Ulaanbaatar|47.89|106.91|1200|46.9|103.8
+country|montenegro||Podgorica|42.44|19.26|120
+country|morocco||Rabat|34.02|-6.84|700|31.8|-7.1
+country|mozambique||Maputo|-25.97|32.57|1000|-17.3|35.5
+country|myanmar|burma|Naypyidaw|19.76|96.08|900|21.0|96.0
+country|namibia||Windhoek|-22.56|17.08|800|-22.0|17.1
+country|nauru||Yaren|-0.55|166.92|50
+country|nepal||Kathmandu|27.72|85.32|400|28.2|84.0
+country|netherlands|holland|Amsterdam|52.37|4.90|250
+country|new zealand||Wellington|-41.29|174.78|1100|-41.0|172.5
+country|nicaragua||Managua|12.11|-86.24|300
+country|niger||Niamey|13.51|2.11|1000|17.0|9.0
+country|nigeria||Abuja|9.08|7.40|700|9.6|8.1
+country|north korea|dprk|Pyongyang|39.04|125.76|400
+country|north macedonia|macedonia|Skopje|41.99|21.43|150
+country|norway||Oslo|59.91|10.75|1000|64.5|13.0
+country|oman||Muscat|23.59|58.41|800|20.6|56.1
+country|pakistan||Islamabad|33.68|73.05|1000|30.0|69.5
+country|palau||Ngerulmud|7.50|134.62|200
+country|palestine|gaza;west bank;palestinian territories;gaza strip|Ramallah|31.90|35.20|120
+country|panama||Panama City|8.98|-79.52|400
+country|papua new guinea|png|Port Moresby|-9.44|147.18|900|-6.3|145.0
+country|paraguay||Asuncion|-25.26|-57.58|500
+country|peru||Lima|-12.05|-77.04|1000|-9.2|-75.0
+country|philippines||Manila|14.60|120.98|1100|12.9|122.0
+country|poland||Warsaw|52.23|21.01|400|52.0|19.4
+country|portugal||Lisbon|38.72|-9.14|400|39.6|-8.0
+country|qatar||Doha|25.29|51.53|120
+country|romania||Bucharest|44.43|26.10|400|45.9|25.0
+country|russia|russian federation|Moscow|55.76|37.62|3500|58.0|70.0
+country|rwanda||Kigali|-1.95|30.06|150
+country|saint kitts and nevis|st kitts|Basseterre|17.30|-62.72|80
+country|saint lucia|st lucia|Castries|14.01|-60.99|80
+country|saint vincent and the grenadines|st vincent|Kingstown|13.16|-61.22|80
+country|samoa||Apia|-13.83|-171.76|150
+country|san marino||San Marino|43.94|12.46|40
+country|sao tome and principe|são tomé and príncipe;sao tome|Sao Tome|0.34|6.73|100
+country|saudi arabia|ksa|Riyadh|24.71|46.68|1300|24.0|45.0
+country|senegal||Dakar|14.72|-17.47|400
+country|serbia||Belgrade|44.79|20.45|300
+country|seychelles||Victoria|-4.62|55.45|200
+country|sierra leone||Freetown|8.48|-13.23|250
+country|singapore||Singapore|1.35|103.82|80
+country|slovakia||Bratislava|48.15|17.11|250
+country|slovenia||Ljubljana|46.06|14.51|150
+country|solomon islands||Honiara|-9.43|159.95|500
+country|somalia||Mogadishu|2.05|45.32|900|5.0|46.0
+country|south africa||Pretoria|-25.75|28.19|1100|-29.0|24.5
+country|south korea|korea;republic of korea|Seoul|37.57|126.98|400|36.4|127.9
+country|south sudan||Juba|4.86|31.58|700
+country|spain||Madrid|40.42|-3.70|700|40.2|-3.7
+country|sri lanka||Colombo|6.93|79.86|300|7.6|80.7
+country|sudan||Khartoum|15.50|32.56|1200|15.6|30.0
+country|suriname||Paramaribo|5.85|-55.20|400
+country|sweden||Stockholm|59.33|18.07|800|62.0|15.0
+country|switzerland||Bern|46.95|7.45|200
+country|syria||Damascus|33.51|36.28|400|35.0|38.5
+country|taiwan||Taipei|25.03|121.57|250|23.7|121.0
+country|tajikistan||Dushanbe|38.56|68.77|400
+country|tanzania||Dodoma|-6.16|35.75|900|-6.4|34.9
+country|thailand||Bangkok|13.76|100.50|900|15.0|101.0
+country|timor-leste|east timor;timor leste|Dili|-8.56|125.57|200
+country|togo||Lome|6.13|1.22|300
+country|tonga||Nuku'alofa|-21.14|-175.20|300
+country|trinidad and tobago|trinidad|Port of Spain|10.66|-61.51|150
+country|tunisia||Tunis|36.81|10.18|500
+country|turkey|turkiye;türkiye|Ankara|39.93|32.86|900|39.0|35.0
+country|turkmenistan||Ashgabat|37.96|58.33|600|39.0|59.0
+country|tuvalu||Funafuti|-8.52|179.20|200
+country|uganda||Kampala|0.35|32.58|400
+country|ukraine||Kyiv|50.45|30.52|700|49.0|32.0
+country|united arab emirates|uae;emirates;the emirates|Abu Dhabi|24.45|54.38|250
+country|united kingdom|uk;britain;great britain;england;the uk|London|51.51|-0.13|600|54.0|-2.5
+country|united states|usa;us;u.s.;america;united states of america;the us;the states|Washington|38.91|-77.04|3000|39.8|-98.6
+country|uruguay||Montevideo|-34.90|-56.19|300
+country|uzbekistan||Tashkent|41.30|69.24|700|41.5|64.6
+country|vanuatu||Port Vila|-17.73|168.32|400
+country|vatican city|vatican|Vatican City|41.90|12.45|30
+country|venezuela||Caracas|10.48|-66.90|900|7.0|-66.0
+country|vietnam|viet nam|Hanoi|21.03|105.85|800|16.0|107.0
+country|yemen||Sanaa|15.37|44.19|600
+country|zambia||Lusaka|-15.39|28.32|800|-13.5|27.8
+country|zimbabwe||Harare|-17.83|31.05|500|-19.0|29.8
+city|new york|nyc;new york city|New York|40.71|-74.01|250
+city|los angeles|la|Los Angeles|34.05|-118.24|250
+city|san francisco|sf;bay area|San Francisco|37.77|-122.42|250
+city|chicago||Chicago|41.88|-87.63|250
+city|houston||Houston|29.76|-95.37|250
+city|miami||Miami|25.76|-80.19|250
+city|seattle||Seattle|47.61|-122.33|250
+city|anchorage||Anchorage|61.22|-149.90|300
+city|honolulu|hawaii|Honolulu|21.31|-157.86|300
+city|toronto||Toronto|43.65|-79.38|250
+city|vancouver||Vancouver|49.28|-123.12|250
+city|montreal||Montreal|45.50|-73.57|250
+city|sao paulo|são paulo|Sao Paulo|-23.55|-46.63|250
+city|rio de janeiro|rio|Rio de Janeiro|-22.91|-43.17|250
+city|cape town||Cape Town|-33.92|18.42|250
+city|johannesburg|joburg|Johannesburg|-26.20|28.05|250
+city|lagos||Lagos|6.52|3.38|250
+city|casablanca||Casablanca|33.57|-7.59|250
+city|alexandria||Alexandria|31.20|29.92|250
+city|mombasa||Mombasa|-4.04|39.67|250
+city|istanbul||Istanbul|41.01|28.98|300
+city|dubai||Dubai|25.20|55.27|200
+city|jeddah||Jeddah|21.54|39.17|250
+city|mecca|makkah|Mecca|21.39|39.86|200
+city|medina|madinah|Medina|24.47|39.61|200
+city|karachi||Karachi|24.86|67.01|250
+city|lahore||Lahore|31.55|74.34|250
+city|mumbai|bombay|Mumbai|19.08|72.88|250
+city|kolkata|calcutta|Kolkata|22.57|88.36|250
+city|bangalore|bengaluru|Bangalore|12.97|77.59|250
+city|chennai||Chennai|13.08|80.27|250
+city|shanghai||Shanghai|31.23|121.47|300
+city|hong kong||Hong Kong|22.32|114.17|250
+city|shenzhen||Shenzhen|22.54|114.06|250
+city|guangzhou||Guangzhou|23.13|113.26|250
+city|osaka||Osaka|34.69|135.50|250
+city|sydney||Sydney|-33.87|151.21|300
+city|melbourne||Melbourne|-37.81|144.96|300
+city|perth||Perth|-31.95|115.86|300
+city|auckland||Auckland|-36.85|174.76|300
+city|saint petersburg|st petersburg;st. petersburg|Saint Petersburg|59.93|30.34|300
+city|barcelona||Barcelona|41.39|2.17|250
+city|milan||Milan|45.46|9.19|250
+city|munich||Munich|48.14|11.58|250
+city|frankfurt||Frankfurt|50.11|8.68|250
+city|zurich||Zurich|47.38|8.54|250
+city|geneva||Geneva|46.20|6.14|250
+city|edinburgh||Edinburgh|55.95|-3.19|250
+city|manchester||Manchester|53.48|-2.24|250
+city|antarctica|mcmurdo;mcmurdo station;south pole|McMurdo (Antarctica)|-77.85|166.67|1500

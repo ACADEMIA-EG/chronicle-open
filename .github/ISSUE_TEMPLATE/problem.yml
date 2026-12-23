@@ -1,0 +1,19 @@
+name: Something does not work
+description: A screen, button or page misbehaves
+title: "Problem: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "What you did, what you saw and what you expected."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Device and browser"
+      placeholder: "Android phone, Chrome"
+    validations:
+      required: true

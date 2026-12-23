@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Chronicle — Sovereign Universal Observation Environment. Live orbital, seismic and deep-space telemetry in a mission-control interface." />
+
+    <!-- PWA / iOS Home Screen -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <!-- Opaque black, not "black-translucent": on recent iOS the translucent style makes a home-screen app's page ~60px shorter than the screen (an unpainted strip under the tab bar). The UI is black, so the bar blends in. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Chronicle" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180x180.png" />
+
+    <title>Chronicle</title>
+    <style>
+      /* First-paint splash (also reused by the React <Splash/>): visible before any JS loads. */
+      html, body { background: #000; margin: 0; }
+      .splash { position: fixed; inset: 0; z-index: 9999; background: #000; color: #fff; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 10px; font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+        transition: opacity 0.5s ease; }
+      .splash--out { opacity: 0; pointer-events: none; }
+      .splash__logo { width: 88px; height: 88px; border-radius: 20px; animation: splash-glow 3.2s ease-in-out infinite; }
+      .splash__title { font-size: 14px; font-weight: 700; letter-spacing: 6px; }
+      .splash__log { min-height: 84px; width: min(340px, 86vw); font-size: 11px; line-height: 1.55; color: #8a92a3; text-align: left; overflow: hidden; }
+      .splash__log div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .splash__log div:last-child { color: #00d26a; }
+      @keyframes splash-glow {
+        0%, 100% { filter: drop-shadow(0 0 12px rgba(255,255,255,.18)) drop-shadow(0 0 28px rgba(0,210,106,.12)); }
+        50% { filter: drop-shadow(0 0 22px rgba(255,255,255,.4)) drop-shadow(0 0 50px rgba(0,210,106,.3)); }
+      }
+      @media (prefers-reduced-motion: reduce) { .splash { transition: none; } .splash__logo { animation: none; } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="splash" aria-hidden="true">
+        <img class="splash__logo" src="/icon.svg" alt="" />
+        <div class="splash__title">CHRONICLE</div>
+        <div class="splash__log"></div>
+      </div>
+    </div>
+    <noscript>Chronicle needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

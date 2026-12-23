@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#000000" />
+<title>Methods and data · Chronicle</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<style>
+:root{color-scheme:dark}body{margin:0;background:#07080b;color:#d5d9e2;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main{max-width:46rem;margin:0 auto;padding:0 20px}header{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding-top:18px;padding-bottom:18px}
+header img{width:32px;height:32px;border-radius:7px;vertical-align:middle;margin-right:8px}header a{color:#d5d9e2;text-decoration:none}header a:hover{text-decoration:underline}
+main{padding-bottom:80px}h1{font-size:2rem;line-height:1.2;color:#fff;text-wrap:balance}h2{margin-top:2.6rem;font-size:1.35rem;color:#fff}h3{margin-top:1.8rem;font-size:1.08rem;color:#fff}
+a{color:#7cc4ff}a:focus-visible{outline:2px solid #7cc4ff;outline-offset:2px}code{font:0.9em ui-monospace,Menlo,monospace;background:#171a21;padding:.1em .35em;border-radius:4px}
+pre{background:#11141a;border:1px solid #262b36;border-radius:8px;padding:14px 16px;overflow-x:auto}pre code{background:none;padding:0}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid #262b36}th{color:#fff}li{margin:.3em 0}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/icon.svg" alt="" />Chronicle</a><a href="/methods.html">Methods &amp; data</a><a href="/lesson-moving-pole.html">Lesson</a></header>
+<main>
+<h1>Methods and data</h1>
+<p>What Chronicle shows, where it comes from, how it is calculated, and what it cannot tell you.</p>
+<h2>The rule everything follows</h2>
+<p>Every number is one of three things, and the page says which: <strong>measured</strong> (someone's instrument recorded it), <strong>catalogued</strong> (it comes from a published table) or <strong>calculated here</strong> (from the first two, with the method below). Drawings are labelled as drawings. When something is not held, the app says so instead of filling the gap.</p>
+<h2>Download the data</h2>
+<p>Recorded events as CSV, newest first, each row with its source. Change <code>days</code> (1 to 30) or add <code>&amp;format=json</code>.</p>
+<ul><li><a href="/api/open-data?kind=quakes&amp;days=7" download>Earthquakes and other seismic events, 7 days</a></li><li><a href="/api/open-data?kind=hazards&amp;days=30" download>World hazards, 30 days</a></li><li><a href="/api/open-data?kind=heat&amp;days=7" download>New heat sources, 7 days</a></li><li><a href="/api/open-data?kind=geomagnetic&amp;days=30" download>Geomagnetic activity (Kp), 30 days</a></li><li><a href="/api/open-data?kind=flares&amp;days=30" download>Solar flares, 30 days</a></li></ul>
+<p>A download stops at 5,000 rows; the JSON version says whether it is complete. For research, take the data from the original provider: they correct their catalogues later, and those corrections do not always reach the copy here.</p>
+<h2>Live sources</h2>
+<div class="table"><table><thead><tr><th>What</th><th>Source</th><th>Checked</th><th>Good to know</th></tr></thead><tbody><tr><td>Earthquakes</td><td>USGS</td><td>every minute</td><td>first locations and sizes are preliminary</td></tr><tr><td>Earthquakes, Europe and nearby</td><td>EMSC</td><td>every 2 minutes</td><td>two reports within 60 seconds and 100 km are treated as one event</td></tr><tr><td>Cyclones, floods, volcanoes, droughts, wildfires</td><td>GDACS</td><td>every 30 minutes</td><td>colours are GDACS's own estimate of human impact</td></tr><tr><td>Heat seen from space</td><td>NASA FIRMS (VIIRS, 375 m)</td><td>every 3 hours</td><td>shows heat, never its cause</td></tr><tr><td>Weather</td><td>Open-Meteo, with MET Norway as backup</td><td>every 30 minutes</td><td>43 stations, model-based</td></tr><tr><td>Geomagnetic activity and solar flares</td><td>NOAA SWPC and GOES</td><td>every 5 minutes</td><td>Kp is a three-hour average</td></tr><tr><td>Planet positions</td><td>NASA JPL Horizons</td><td>every 6 hours</td><td></td></tr><tr><td>Space station position</td><td>wheretheiss.at</td><td>every 30 seconds</td><td></td></tr><tr><td>Satellite orbits</td><td>CelesTrak</td><td>daily copy</td><td>about 1,550 of the many thousands in orbit</td></tr><tr><td>Changing stars</td><td>ESA Gaia alerts</td><td>every 30 minutes</td><td></td></tr></tbody></table></div>
+<p>Small events may appear up to 30 minutes after they are received, because they are stored in batches.</p>
+<h2>Catalogues</h2>
+<div class="table"><table><thead><tr><th>What</th><th>Source</th></tr></thead><tbody><tr><td>Confirmed exoplanets</td><td>NASA Exoplanet Archive, refreshed weekly</td></tr><tr><td>Stars brighter than magnitude 5.0</td><td>HYG v4.1 (Hipparcos, Yale, Gliese), CC BY-SA 4.0</td></tr><tr><td>About 3,300 galaxies</td><td>OpenNGC, CC BY-SA 4.0</td></tr><tr><td>Spiral-arm distances</td><td>Reid et al. 2019, ApJ 885, 131</td></tr><tr><td>Star counts near the Sun</td><td>ESA Gaia DR3</td></tr><tr><td>Transit light curves</td><td>Kepler and TESS, from MAST</td></tr><tr><td>Planet spectra</td><td>NASA Exoplanet Archive, one paper per planet</td></tr><tr><td>Pictures</td><td>NASA Image and Video Library; sky surveys through CDS hips2fits</td></tr><tr><td>Coastlines</td><td>Natural Earth</td></tr></tbody></table></div>
+<h2>How things are calculated</h2>
+<h3>The ancient sky</h3>
+<p>Earth's axis slowly swings round, so the stars that mark north change. The pole is moved with the IAU 2006 precession angles (Capitaine et al. 2003) and stars are moved in a straight line by their catalogued proper motion. The error is around arcminutes within 5,000 years of 2000. Beyond about 10,000 years it is only a rough guide, because the formula was never meant for a full 25,800-year cycle.</p>
+<h3>Planets on a date</h3>
+<p>From 1700 to 2100, from low-precision orbital elements (Schlyter): about 1 to 2 arcminutes for planets and 0.3 degrees for the Moon. Constellations use the official IAU boundaries.</p>
+<h3>Satellites and radio passes</h3>
+<p>Positions use the standard SGP4 method on published orbital elements. A pass is listed when the satellite climbs above 15 degrees. The expected radio frequency includes the Doppler shift from its speed towards or away from you.</p>
+<h3>Earthquake energy</h3>
+<p>Energy comes from magnitude with the Gutenberg-Richter relation, log10 E = 1.5 M + 4.8, in joules. The comparison with TNT uses 4.184 million joules per kilogram. It is the energy carried by seismic waves, not everything the event released.</p>
+<h3>Is today unusual?</h3>
+<p>The last 24 hours are compared with each of up to 30 earlier days, using natural earthquakes of magnitude 4.5 and above, as a z-score. It needs at least 7 days of history. It describes the record kept here and predicts nothing.</p>
+<h3>New heat sources</h3>
+<p>A place counts as new when a 5 km square lights up after four days with no detection. Labels such as "one-off flash" describe how the heat behaved over days. They are never proof of a cause.</p>
+<h3>Where changing stars appear</h3>
+<p>The sky is cut into 48 equal areas and the number of Gaia alerts in each is compared with an even spread. Differences are expected: most stars lie along the Milky Way, and Gaia does not look at every part of the sky equally often. A difference here is not a discovery.</p>
+<h3>Galaxy distances</h3>
+<p>Distances for the OpenNGC galaxies are estimated from redshift with a Hubble constant of 70 km/s per megaparsec. Members of the Virgo and Fornax clusters take their cluster's distance. They can be well off for nearby galaxies, whose own motion matters.</p>
+<h3>Kinds of planet</h3>
+<p>"Rocky", "gas giant" and the liquid-water zone are estimates from size and heat. Only a few planets have a measured atmosphere.</p>
+<h2>What the pictures are not</h2>
+<ul><li>Planet orbits and star distances in the 3D view are squeezed so that everything fits. The ruler and the numbers use real distances.</li><li>No one has photographed an exoplanet's surface. Those worlds are drawings.</li><li>The faint spiral arms on the Milky Way map are an artist's impression. The coloured points on it are measured.</li><li>The Big Bang scene is an illustration.</li></ul>
+<h2>Kronos</h2>
+<p>Kronos is the guide in the header. In this edition it uses no language model: it looks up the catalogues and live feeds, or runs the calculations above, and returns the result. It keeps no record of your question. A fuller Kronos is in development and will be opened step by step.</p>
+<h2>Names</h2>
+<p>Standard scientific names come first. Some events also carry a Chronicle name in brackets, for example "Quarry blast (High-Energy Kinetic Pulse)". Those names belong to this project and should not be used in scientific writing.</p>
+<h2>Not for safety decisions</h2>
+<p>This is for learning. Follow your national warning service in an emergency.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,292 @@
+{
+ "source": "NASA Image and Video Library (images.nasa.gov). NASA content is not copyrighted unless stated; credit NASA.",
+ "built": "2026-10-15",
+ "images": {
+  "SOL": {
+   "nasaId": "PIA26681",
+   "title": "Image of Sun From NASA's Solar Dynamics Observatory",
+   "note": "From NASA's Solar Dynamics Observatory. SDO sees the Sun mostly in ultraviolet light, where colours are assigned, not seen.",
+   "credit": "NASA/GSFC/Solar Dynamics Observatory",
+   "date": "2025-09-15",
+   "small": "https://images-assets.nasa.gov/image/PIA26681/PIA26681~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA26681/PIA26681~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA26681/PIA26681~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA26681"
+  },
+  "MERCURY": {
+   "nasaId": "PIA12051",
+   "title": "A Global View of Mercury Surface",
+   "note": "From NASA's MESSENGER, in enhanced colour that exaggerates real differences in the rock: a thin crescent on approach joined to the fuller view as it left.",
+   "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Smithsonian Institution/Carnegie Institution of Washington",
+   "date": "2009-05-12",
+   "small": "https://images-assets.nasa.gov/image/PIA12051/PIA12051~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA12051/PIA12051~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA12051/PIA12051~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA12051"
+  },
+  "VENUS": {
+   "nasaId": "PIA00478",
+   "title": "Venus - Global View Centered at 180 degrees",
+   "note": "Not a photograph. Radar maps from NASA's Magellan, laid on a computer-made globe, because Venus's clouds hide its surface from cameras.",
+   "credit": "NASA/JPL",
+   "date": "1996-11-26",
+   "small": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA00478"
+  },
+  "EARTH": {
+   "nasaId": "GSFC_20171208_Archive_e001386",
+   "title": "Most Amazing High Definition Image of Earth - Blue Marble 2012",
+   "note": "A composite built from a satellite's VIIRS instrument, not a single photograph.",
+   "credit": "NASA (GSFC)",
+   "date": "2017-12-08",
+   "small": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~large.jpg",
+   "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386"
+  },
+  "LUNA": {
+   "nasaId": "GSFC_20171208_Archive_e001861",
+   "title": "Full Moon",
+   "note": "A computer-made view: the shadows are worked out from the Moon's real elevation map, measured by NASA's Lunar Reconnaissance Orbiter.",
+   "credit": "NASA (GSFC)",
+   "date": "2017-12-08",
+   "small": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001861/GSFC_20171208_Archive_e001861~large.jpg",
+   "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861"
+  },
+  "MARS": {
+   "nasaId": "PIA01253",
+   "title": "Springtime on Mars: Hubble Best View of the Red Planet",
+   "note": "Seen by the Hubble Space Telescope.",
+   "credit": "JPL/NASA/STScI",
+   "date": "1998-05-02",
+   "small": "https://images-assets.nasa.gov/image/PIA01253/PIA01253~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA01253/PIA01253~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA01253/PIA01253~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA01253"
+  },
+  "JUPITER": {
+   "nasaId": "PIA04866",
+   "title": "Cassini Jupiter Portrait",
+   "note": "A true-colour mosaic from NASA's Cassini spacecraft, at its closest approach to Jupiter.",
+   "credit": "NASA/JPL/Space Science Institute",
+   "date": "2003-11-13",
+   "small": "https://images-assets.nasa.gov/image/PIA04866/PIA04866~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA04866/PIA04866~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA04866/PIA04866~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA04866"
+  },
+  "SATURN": {
+   "nasaId": "PIA06193",
+   "title": "The Greatest Saturn Portrait ...Yet",
+   "note": "A natural-colour mosaic of 126 images from NASA's Cassini spacecraft.",
+   "credit": "NASA/JPL/Space Science Institute",
+   "date": "2005-02-24",
+   "small": "https://images-assets.nasa.gov/image/PIA06193/PIA06193~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA06193/PIA06193~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA06193/PIA06193~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA06193"
+  },
+  "URANUS": {
+   "nasaId": "PIA18182",
+   "title": "Uranus as seen by NASA Voyager 2",
+   "note": "Taken by NASA's Voyager 2 in 1986.",
+   "credit": "NASA/JPL-Caltech",
+   "date": "1986-12-18",
+   "small": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg",
+   "page": "https://images.nasa.gov/details/PIA18182"
+  },
+  "NEPTUNE": {
+   "nasaId": "PIA02210",
+   "title": "Neptune",
+   "note": "A contrast-enhanced colour picture from NASA's Voyager 2, August 1989.",
+   "credit": "NASA/JPL",
+   "date": "1999-08-19",
+   "small": "https://images-assets.nasa.gov/image/PIA02210/PIA02210~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA02210/PIA02210~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA02210/PIA02210~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA02210"
+  },
+  "IO": {
+   "nasaId": "PIA00282",
+   "title": "Io - Full Disk Centered on Media Regio",
+   "note": "Io's face as seen by NASA's Galileo spacecraft.",
+   "credit": "NASA/JPL",
+   "date": "1997-09-08",
+   "small": "https://images-assets.nasa.gov/image/PIA00282/PIA00282~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA00282/PIA00282~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA00282/PIA00282~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA00282"
+  },
+  "EUROPA": {
+   "nasaId": "PIA16827",
+   "title": "Repeated Flybys Yield a Pole-to-Pole View of Europa",
+   "note": "A mosaic of NASA Galileo images: sharper regional views laid over a lower-resolution global view.",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "date": "2013-03-05",
+   "small": "https://images-assets.nasa.gov/image/PIA16827/PIA16827~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA16827/PIA16827~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA16827/PIA16827~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA16827"
+  },
+  "GANYMEDE": {
+   "nasaId": "PIA00706",
+   "title": "Ganymede Global",
+   "note": "A global view of Ganymede.",
+   "credit": "NASA/JPL",
+   "date": "1997-09-07",
+   "small": "https://images-assets.nasa.gov/image/PIA00706/PIA00706~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA00706/PIA00706~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA00706/PIA00706~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA00706"
+  },
+  "CALLISTO": {
+   "nasaId": "PIA03456",
+   "title": "Global Callisto in Color",
+   "note": "A colour image from NASA's Galileo spacecraft.",
+   "credit": "NASA/JPL/DLR",
+   "date": "2001-08-22",
+   "small": "https://images-assets.nasa.gov/image/PIA03456/PIA03456~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA03456/PIA03456~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA03456/PIA03456~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA03456"
+  },
+  "TITAN": {
+   "nasaId": "PIA14602",
+   "title": "Hazy Orange Orb",
+   "note": "A natural-colour view from NASA's Cassini: the orange is Titan's thick haze, not its surface.",
+   "credit": "NASA/JPL-Caltech/Space Science Institute",
+   "date": "2012-04-02",
+   "small": "https://images-assets.nasa.gov/image/PIA14602/PIA14602~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA14602/PIA14602~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA14602/PIA14602~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA14602"
+  },
+  "ENCELADUS": {
+   "nasaId": "PIA14858",
+   "title": "Saturn Geyser Moon Enceladus Shows off for NASA Cassini",
+   "note": "From NASA Cassini's flyby of 1 October 2011, past the jets of water vapour and ice.",
+   "credit": "NASA/JPL-Caltech/Space Science Institute",
+   "date": "2011-10-05",
+   "small": "https://images-assets.nasa.gov/image/PIA14858/PIA14858~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA14858/PIA14858~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA14858/PIA14858~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA14858"
+  },
+  "TRITON": {
+   "nasaId": "PIA02211",
+   "title": "Triton",
+   "note": "A colour image taken by NASA's Voyager 2 in August 1989.",
+   "credit": "NASA/JPL",
+   "date": "1999-08-19",
+   "small": "https://images-assets.nasa.gov/image/PIA02211/PIA02211~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA02211/PIA02211~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA02211/PIA02211~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA02211"
+  },
+  "GAL-M31": {
+   "nasaId": "PIA08787",
+   "title": "Amazing Andromeda Galaxy",
+   "note": "A composite of ultraviolet (GALEX) and infrared (Spitzer) light; the colours are assigned.",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2006-09-28",
+   "small": "https://images-assets.nasa.gov/image/PIA08787/PIA08787~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA08787/PIA08787~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA08787/PIA08787~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA08787"
+  },
+  "GAL-LMC": {
+   "nasaId": "PIA07137",
+   "title": "What Old is New in the Large Magellanic Cloud",
+   "note": "An infrared mosaic of 300,000 tiles from NASA's Spitzer Space Telescope; the colours are assigned.",
+   "credit": "NASA/JPL-Caltech/STScI",
+   "date": "2006-09-01",
+   "small": "https://images-assets.nasa.gov/image/PIA07137/PIA07137~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA07137/PIA07137~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA07137/PIA07137~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA07137"
+  },
+  "GAL-M51": {
+   "nasaId": "PIA04230",
+   "title": "Whirlpool Galaxy",
+   "note": "From the Hubble Space Telescope: visible starlight and glowing hydrogen.",
+   "credit": "NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO",
+   "date": "1999-12-04",
+   "small": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA04230/PIA04230~small.jpg",
+   "page": "https://images.nasa.gov/details/PIA04230"
+  },
+  "GAL-M104": {
+   "nasaId": "PIA15226",
+   "title": "Hubble Spies Spectacular Sombrero",
+   "note": "From the Hubble Space Telescope.",
+   "credit": "NASA/STScI/AURA",
+   "date": "2005-05-05",
+   "small": "https://images-assets.nasa.gov/image/PIA15226/PIA15226~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA15226/PIA15226~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA15226/PIA15226~medium.jpg",
+   "page": "https://images.nasa.gov/details/PIA15226"
+  },
+  "GAL-NGC4038": {
+   "nasaId": "GSFC_20171208_Archive_e001327",
+   "title": "NASA Hubble Sees Sparring Antennae Galaxies",
+   "note": "The Hubble Space Telescope's best image so far of the Antennae galaxies (NASA/ESA).",
+   "credit": "NASA (GSFC)",
+   "date": "2017-12-08",
+   "small": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001327/GSFC_20171208_Archive_e001327~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001327/GSFC_20171208_Archive_e001327~small.jpg",
+   "large": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001327/GSFC_20171208_Archive_e001327~small.jpg",
+   "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327"
+  },
+  "GAL-M87": {
+   "nasaId": "PIA23122",
+   "title": "Spitzer Captures Messier 87",
+   "note": "An infrared image from NASA's Spitzer. M87 is home to the black hole imaged by the Event Horizon Telescope.",
+   "credit": "NASA/JPL-Caltech/IPAC/Event Horizon Telescope Collaboration",
+   "date": "2019-04-25",
+   "small": "https://images-assets.nasa.gov/image/PIA23122/PIA23122~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA23122/PIA23122~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA23122/PIA23122~medium.jpg",
+   "page": "https://images.nasa.gov/details/PIA23122"
+  },
+  "GAL-M101": {
+   "nasaId": "PIA15630",
+   "title": "Pinwheel Galaxy Rainbow",
+   "note": "Combines data from four NASA space telescopes; colours are assigned.",
+   "credit": "NASA/JPL-Caltech/ESA/STScI/CXC",
+   "date": "2012-05-23",
+   "small": "https://images-assets.nasa.gov/image/PIA15630/PIA15630~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA15630/PIA15630~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA15630/PIA15630~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA15630"
+  },
+  "GAL-CENA": {
+   "nasaId": "PIA04624",
+   "title": "Galaxy Centaurus A",
+   "note": "An ultraviolet image from NASA's GALEX space telescope; the colours are assigned.",
+   "credit": "NASA/JPL/Caltech",
+   "date": "2003-07-25",
+   "small": "https://images-assets.nasa.gov/image/PIA04624/PIA04624~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA04624/PIA04624~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA04624/PIA04624~medium.jpg",
+   "page": "https://images.nasa.gov/details/PIA04624"
+  },
+  "GAL-M33": {
+   "nasaId": "PIA11970",
+   "title": "M33: A Close Neighbor Reveals its True Size and Splendor",
+   "note": "An infrared image from NASA's Spitzer Space Telescope.",
+   "credit": "NASA/JPL-Caltech",
+   "date": "2009-04-03",
+   "small": "https://images-assets.nasa.gov/image/PIA11970/PIA11970~small.jpg",
+   "medium": "https://images-assets.nasa.gov/image/PIA11970/PIA11970~medium.jpg",
+   "large": "https://images-assets.nasa.gov/image/PIA11970/PIA11970~large.jpg",
+   "page": "https://images.nasa.gov/details/PIA11970"
+  }
+ }
+}

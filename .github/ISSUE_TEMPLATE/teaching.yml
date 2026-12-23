@@ -1,0 +1,12 @@
+name: I used it in a class, or have a lesson idea
+description: Tell us what worked and what did not
+title: "Teaching: "
+labels: [teaching]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: "What happened, or what is your idea?"
+      description: "Age group, subject and what the learners did. Please do not name students."
+    validations:
+      required: true

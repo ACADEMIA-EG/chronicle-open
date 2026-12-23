@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#000000" />
+<title>Lesson: the star that marks north · Chronicle</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<style>
+:root{color-scheme:dark}body{margin:0;background:#07080b;color:#d5d9e2;font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main{max-width:46rem;margin:0 auto;padding:0 20px}header{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding-top:18px;padding-bottom:18px}
+header img{width:32px;height:32px;border-radius:7px;vertical-align:middle;margin-right:8px}header a{color:#d5d9e2;text-decoration:none}header a:hover{text-decoration:underline}
+main{padding-bottom:80px}h1{font-size:2rem;line-height:1.2;color:#fff;text-wrap:balance}h2{margin-top:2.6rem;font-size:1.35rem;color:#fff}h3{margin-top:1.8rem;font-size:1.08rem;color:#fff}
+a{color:#7cc4ff}a:focus-visible{outline:2px solid #7cc4ff;outline-offset:2px}code{font:0.9em ui-monospace,Menlo,monospace;background:#171a21;padding:.1em .35em;border-radius:4px}
+pre{background:#11141a;border:1px solid #262b36;border-radius:8px;padding:14px 16px;overflow-x:auto}pre code{background:none;padding:0}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid #262b36}th{color:#fff}li{margin:.3em 0}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/icon.svg" alt="" />Chronicle</a><a href="/methods.html">Methods &amp; data</a><a href="/lesson-moving-pole.html">Lesson</a></header>
+<main>
+<h1>Lesson: the star that marks north</h1>
+<p><strong>For:</strong> ages 14 and up, or an introductory astronomy or programming class. <strong>Time:</strong> about 50 minutes. <strong>Needs:</strong> one phone or computer between two; Python 3 for the last part, with nothing to install.</p>
+<h2>What you will learn</h2>
+<ul><li>The sky's north pole moves, so the North Star has not always been Polaris.</li><li>How to test a claim about the past with a calculation.</li><li>How far to trust a calculation, and why.</li></ul>
+<h2>Start with a question (5 minutes)</h2>
+<p>The Great Pyramid was built around 2560 BCE. Its builders lined it up closely with north. <strong>Could they have used Polaris?</strong> Write down your guess and one reason.</p>
+<h2>Look (10 minutes)</h2>
+<ol><li>Open <a href="/?tab=temporal">the ancient sky</a> and choose <strong>II · Ancient</strong>.</li><li>Set the year to 2560 BCE. Find the pole marker, then the nearest bright star.</li><li>Move the year slowly to today. Watch which star the pole moves towards.</li></ol>
+<p>Write down the star nearest the pole in 2560 BCE, and the star nearest it now.</p>
+<h2>Why it happens (10 minutes)</h2>
+<p>Earth spins like a top that leans. The Sun and Moon pull on its bulging middle, so the axis swings slowly round in a circle that takes about 25,800 years. This is called <strong>precession</strong>. The stars stay almost where they are; the point that Earth's axis aims at moves among them.</p>
+<h2>Check it with code (20 minutes)</h2>
+<p>The whole program is <code>lessons/moving-pole/pole.py</code>. This is the part that matters:</p>
+<pre><code>def distance_from_pole(star, year):
+    ra, dec, pm_ra, pm_dec = STARS[star]
+    ra, dec = astro.apply_proper_motion(ra, dec, pm_ra, pm_dec, year - 2000)
+    return astro.separation_deg(*astro.pole_of_date(year), ra, dec)</code></pre>
+<p>It moves the star to where it was in that year, finds where the pole was, and measures the angle between them. From the repository's folder, run:</p>
+<pre><code>python3 lessons/moving-pole/pole.py</code></pre>
+<p>You should see the distance of each star from the pole, in degrees:</p>
+<div class="table"><table><thead><tr><th>Year</th><th>Polaris</th><th>Thuban</th><th>Vega</th></tr></thead><tbody><tr><td>2560 BCE</td><td>25.25</td><td>1.34</td><td>47.18</td></tr><tr><td>1000 BCE</td><td>17.20</td><td>10.05</td><td>50.43</td></tr><tr><td>2000</td><td>0.74</td><td>25.62</td><td>51.22</td></tr><tr><td>3000</td><td>5.05</td><td>30.19</td><td>49.84</td></tr></tbody></table></div>
+<p><strong>Tasks</strong></p>
+<ol><li>Your fist at arm's length covers about 10 degrees of sky. How many fists from the pole was Polaris in 2560 BCE?</li><li>In which year was Thuban closest to the pole? The program prints it.</li><li>Add a star of your choice to <code>STARS</code>. Has it ever been a good pole star?</li></ol>
+<h2>How sure are we? (5 minutes)</h2>
+<ul><li>The precession formula is very good within about 5,000 years of 2000. The pyramid is inside that range.</li><li>Try the year 14000. The program still gives an answer, but the formula was not made for it. <strong>A number is not automatically a good number.</strong></li><li>The calculation shows where Thuban was. It does not show which method the builders used. That is still debated, and it needs different evidence.</li></ul>
+<h2>Answers for teachers</h2>
+<ul><li>Polaris was about 25 degrees from the pole, about two and a half fists. It could not have marked north.</li><li>Thuban was about 1.3 degrees away in 2560 BCE, and nearest around 2800 BCE at about 0.1 degrees.</li><li>Good answers separate what was calculated from what is guessed about the builders.</li><li>A common mistake is to say that the stars moved. Proper motion is tiny here; the axis moved.</li></ul>
+<h2>Use this lesson</h2>
+<p>You may copy and change it under the licence in the repository. Please say where it came from. If you teach with it, tell us what worked and what did not.</p>
+</main>
+</body>
+</html>

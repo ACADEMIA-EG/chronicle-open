@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Chronicle, please cite it as below, and cite the original data providers you relied on."
+title: "Chronicle: the sky and the Earth, live, with the source of every number"
+type: software
+authors:
+  - name: "ACADEMIA EG"
+version: 1.0.0
+url: "https://chronos-oracle-public.pages.dev"
+repository-code: "https://github.com/CHONOS-ORACLE/chronicle-open"
+license: MIT
+keywords: [astronomy, earth science, education, visualization, open data]

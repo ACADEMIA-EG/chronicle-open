@@ -1,0 +1,51 @@
+{
+  "name": "chronicle",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/bodyfacts.test.ts tests/exoplanets.test.ts tests/gaiadensity.test.ts tests/galaxies.test.ts tests/galaxymap.test.ts tests/home.test.ts tests/layout.test.ts tests/lightcurves.test.ts tests/masers.test.ts tests/measure.test.ts tests/ngc.test.ts tests/orbit.test.ts tests/orbitclock.test.ts tests/skyimage.test.ts tests/spectra.test.ts tests/stars.test.ts tests/tour.test.ts tests/workspace.test.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@types/three": "0.188.0",
+    "lucide-react": "1.95.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "satellite.js": "^5.0.0",
+    "three": "0.188.0",
+    "workbox-window": "7.4.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.12.2",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vite-pwa/assets-generator": "1.0.4",
+    "@vitejs/plugin-react": "4.7.0",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "globals": "17.15.1",
+    "typescript": "6.0.2",
+    "typescript-eslint": "8.77.0",
+    "vite": "6.4.6",
+    "vite-plugin-pwa": "1.3.0",
+    "workbox-core": "7.4.1",
+    "workbox-expiration": "7.4.1",
+    "workbox-precaching": "7.4.1",
+    "workbox-routing": "7.4.1",
+    "workbox-strategies": "7.4.1"
+  }
+}
