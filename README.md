@@ -2,7 +2,7 @@
 
 Chronicle is a free web app for exploring space and the Earth together: live earthquakes, storms, satellites and space weather beside real catalogues of stars, planets and galaxies. It runs in a browser on a phone or a computer. It is made for students, teachers and anyone curious.
 
-[![test](https://github.com/CHONOS-ORACLE/chronicle-open/actions/workflows/test.yml/badge.svg)](https://github.com/CHONOS-ORACLE/chronicle-open/actions/workflows/test.yml)
+[![test](https://github.com/ACADEMIA-EG/chronicle-open/actions/workflows/test.yml/badge.svg)](https://github.com/ACADEMIA-EG/chronicle-open/actions/workflows/test.yml)
 
 **Try it:** <https://chronicle-eg.pages.dev>
 

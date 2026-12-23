@@ -6,6 +6,6 @@ authors:
   - name: "ACADEMIA EG"
 version: 1.0.0
 url: "https://chronicle-eg.pages.dev"
-repository-code: "https://github.com/CHONOS-ORACLE/chronicle-open"
+repository-code: "https://github.com/ACADEMIA-EG/chronicle-open"
 license: MIT
 keywords: [astronomy, earth science, education, visualization, open data]
