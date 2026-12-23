@@ -54,7 +54,7 @@ def _areas() -> list[str]:
 def _pull(key: str, grid: "firms.Grid") -> int:
     """Stream every tile into the grid. A tile that fails is skipped (and logged) unless they all fail."""
     kept, failed = 0, 0
-    with httpx.Client(timeout=120.0, headers={"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"}) as client:
+    with httpx.Client(timeout=120.0, headers={"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"}) as client:
         for area in _areas():
             try:
                 with client.stream("GET", firms.URL.format(key=key, area=area, days=firms.DAYS)) as r:

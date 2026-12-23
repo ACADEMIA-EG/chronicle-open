@@ -4,7 +4,7 @@ Chronicle is a free web app for exploring space and the Earth together: live ear
 
 [![test](https://github.com/CHONOS-ORACLE/chronicle-open/actions/workflows/test.yml/badge.svg)](https://github.com/CHONOS-ORACLE/chronicle-open/actions/workflows/test.yml)
 
-**Try it:** <https://chronos-oracle-public.pages.dev>
+**Try it:** <https://chronicle-eg.pages.dev>
 
 | Ask about a star and fly there | The living Earth | On a phone |
 |---|---|---|

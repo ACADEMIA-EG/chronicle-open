@@ -51,7 +51,7 @@ def parse(rows: list) -> dict | None:
 def refresh() -> dict | None:
     """Fetch now (≤5 s). Keeps the previous value if NOAA is unreachable."""
     try:
-        r = httpx.get(URL, timeout=5.0, headers={"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"})
+        r = httpx.get(URL, timeout=5.0, headers={"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"})
         r.raise_for_status()
         value = parse(r.json())
     except Exception as e:  # a missing sense must never break a briefing

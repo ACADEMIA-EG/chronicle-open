@@ -18,7 +18,7 @@ import httpx
 log = logging.getLogger("chronos.orbital")
 
 GROUP_URL = "https://celestrak.org/NORAD/elements/gp.php?GROUP={group}&FORMAT=TLE"
-HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"}
+HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"}
 TTL_S = 6 * 3600
 
 # (celestrak group, label, max objects) — ordered so rarer, more interesting groups win dedupe over the bulk constellations

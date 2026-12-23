@@ -29,7 +29,7 @@ log = logging.getLogger("chronos.worker.spaceweather")
 INTERVAL_SECONDS = 5 * 60
 KP_URL = spaceweather.URL
 FLARE_URL = "https://services.swpc.noaa.gov/json/goes/primary/xray-flares-7-day.json"
-HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"}
+HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"}
 PUSH_MAX_AGE = timedelta(hours=3)
 _loud_stored: set[str] = set()  # strong flares and storms already recorded (dbsleep.py)
 

@@ -143,7 +143,7 @@ def parse(payload, stations: list[tuple[str, str, float, float]] | None = None) 
 # --- fallback: MET Norway (api.met.no). Open-Meteo throttles Render's shared IP (429), so when it refuses we ask met.no for the same
 # stations, one request each, and reshape the answer to Open-Meteo's `current` block so `parse` is reused. No gusts/feels-like there.
 METNO_URL = "https://api.met.no/weatherapi/locationforecast/2.0/compact"
-METNO_UA = "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"
+METNO_UA = "chronicle/1.3 (+https://chronicle-eg.pages.dev)"
 _METNO_CODES = {
     "clearsky": 0, "fair": 1, "partlycloudy": 2, "cloudy": 3, "fog": 45,
     "lightrain": 61, "rain": 63, "heavyrain": 65, "lightsleet": 66, "sleet": 66, "heavysleet": 67,

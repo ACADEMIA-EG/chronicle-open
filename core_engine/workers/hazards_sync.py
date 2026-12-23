@@ -32,7 +32,7 @@ PUSH_MAX_AGE = timedelta(hours=12)
 def sync_once() -> int:
     """Ingest new advisories. Returns the number of new rows. Raises on failure."""
     today = datetime.now(timezone.utc)
-    r = httpx.get(FEED, timeout=30.0, headers={"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"}, params={
+    r = httpx.get(FEED, timeout=30.0, headers={"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"}, params={
         "eventlist": ";".join(hazards.KINDS), "fromdate": (today - timedelta(days=LOOKBACK_DAYS)).strftime("%Y-%m-%d"),
         "todate": today.strftime("%Y-%m-%d"), "alertlevel": "Green;Orange;Red"})
     r.raise_for_status()

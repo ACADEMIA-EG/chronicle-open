@@ -47,7 +47,7 @@ BEACONS: dict[str, tuple[int, float, str]] = {
 TLE_URL = "https://celestrak.org/NORAD/elements/gp.php?CATNR={catnr}&FORMAT=TLE"
 
 
-HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronos-oracle-public.pages.dev)"}
+HEADERS = {"User-Agent": "chronicle/1.3 (+https://chronicle-eg.pages.dev)"}
 ISS_CATNR = 25544
 TLE_TTL_S = 6 * 3600  # TLEs change slowly; CelesTrak asks clients not to poll more than every ~2 h
 _TLE_CACHE: dict[int, tuple[float, tuple[str, str]]] = {}
